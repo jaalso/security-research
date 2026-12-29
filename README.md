@@ -4,7 +4,7 @@ Independent cybersecurity research, threat verification, privacy analysis and  r
 
 ---
 
-## 📁 Labs
+## 🔬  Research topics
 
 Independent threat verification · Privacy analysis · Regulatory context
 
