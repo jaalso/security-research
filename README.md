@@ -10,9 +10,9 @@ Independent threat verification · Privacy analysis · Regulatory context
 
 | # | Research | Type | Status |
 |---|---|---|---|
-| 01 | BrowserGate — LinkedIn Browser Fingerprinting | Threat Verification + Privacy | ✅ Complete |
+| 01 | BrowserGate -> LinkedIn Browser Fingerprinting | Threat Verification + Privacy | ✅ Complete |
 | 02 | Booking.com Storm-1865 Phishing Triage | Live CTI · Incident Prevention · NCSC Report | ✅ Complete |
-| 03 | Windows Telemetry — What Microsoft Sees from a Personal Host | PowerShell · Privacy Dashboard · GDPR Analysis | ✅ Complete |
+| 03 | Windows Telemetry -> What Microsoft Sees from your Windows Device | PowerShell · Privacy Dashboard · GDPR Analysis | ✅ Complete |
 ---
 
 ### 01 · BrowserGate — LinkedIn Browser Fingerprinting
